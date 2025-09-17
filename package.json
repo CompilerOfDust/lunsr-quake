@@ -1,0 +1,21 @@
+{
+  "name": "lunar-quake",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run scripts/get-earthquake-data.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/json2csv": "^5.0.7",
+    "json2csv": "^6.0.0-alpha.2",
+    "node-fetch": "^3.3.2"
+  }
+}
